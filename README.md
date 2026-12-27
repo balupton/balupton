@@ -10,18 +10,18 @@ Benjamin furthers [the commons](https://en.wikipedia.org/wiki/Information_common
 
 🎥 [Coding livestreams.](https://twitch.tv/balupton)
 
-📊 [Full impact dashboard, live evidence, and open data.](https://impact.bevry.me/)
+📊 [Full impact dashboard, live evidence, and open data.](https://impact.balupton.com/)
 
-<a href="https://impact.bevry.me/">
+<a href="https://impact.balupton.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://impact.bevry.me/v1/npm/balupton.svg?design=aurora&theme=dark">
-    <img alt="Benjamin Lupton npm ecosystem impact: packages, monthly downloads, and all-time downloads by year" src="https://impact.bevry.me/v1/npm/balupton.svg?design=aurora&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://impact.balupton.com/v1/npm/balupton.svg?design=aurora&theme=dark">
+    <img alt="Benjamin Lupton npm ecosystem impact: packages, monthly downloads, and all-time downloads by year" src="https://impact.balupton.com/v1/npm/balupton.svg?design=aurora&theme=light">
   </picture>
 </a>
 
-<a href="https://impact.bevry.me/">
+<a href="https://impact.balupton.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://impact.bevry.me/v1/npm/bevryme.svg?design=aurora&theme=dark">
-    <img alt="Bevry npm ecosystem impact: packages, monthly downloads, and all-time downloads by year" src="https://impact.bevry.me/v1/npm/bevryme.svg?design=aurora&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://impact.balupton.com/v1/npm/bevryme.svg?design=aurora&theme=dark">
+    <img alt="Bevry npm ecosystem impact: packages, monthly downloads, and all-time downloads by year" src="https://impact.balupton.com/v1/npm/bevryme.svg?design=aurora&theme=light">
   </picture>
 </a>
